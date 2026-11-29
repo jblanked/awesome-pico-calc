@@ -49,4 +49,5 @@ A curated collection of Awesome resources for the PicoCalc device. If you're new
 - [UF2Loader](https://github.com/pelrun/uf2loader) - Bootloader that loads firmware from PicoCalc's SD card Slot
 - [WezTerm](https://github.com/wezterm/picocalc-wezterm) - SSH client and terminal emulator
 - [Coyote OS](https://github.com/laingcc/Picocalc-Coyote-OS) - Calculator firmware (Text editing, Expression parsing, Function graphing)
+- [Mellivora PicoCalc](https://github.com/James-HoneyBadger/Mellivora_OS_PicoCalc) - Firmware environment with a shell, microSD storage, productivity apps, and BASIC, Tiny C, and Forth interpreters (Pico, Pico 2, and Pico 2 W).
 
