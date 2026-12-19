@@ -50,3 +50,4 @@ A curated collection of Awesome resources for the PicoCalc device. If you're new
 - [WezTerm](https://github.com/wezterm/picocalc-wezterm) - SSH client and terminal emulator
 - [Coyote OS](https://github.com/laingcc/Picocalc-Coyote-OS) - Calculator firmware (Text editing, Expression parsing, Function graphing)
 - [picoJVM](https://github.com/aernan9120/picojava) - A java IDE and JVM for the picoccalc on the rp2350
+- [Pico/OS](https://github.com/James-HoneyBadger/PicoOS) - Open source firmware with a shell, BASIC, Forth, Tiny C, apps, games, native modules, and Wi-Fi networking on Pico 2 W.
